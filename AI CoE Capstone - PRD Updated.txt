@@ -1,0 +1,2079 @@
+PRD
+ 
+
+AI  Powered  LLM-Generated  Experiment  Briefs,  
+Readouts
+ 
+&
+ 
+Future
+ 
+Campaign
+ 
+Recommendations:
+ 
+An  AI-driven,  end-to-end  platform  that  automates  category  agnostic  campaign  design,  
+targeting,
+ 
+measurement,
+ 
+and
+ 
+optimization
+ 
+using
+ 
+a
+ 
+multi-agent
+ 
+LLM
+ 
+system
+ 
+integrated
+ 
+with
+ 
+enterprise
+ 
+data
+ 
+systems.
+  Project  Team:  Anirudh  Rao,  Niharika  Ganesan,  Akash  Agarwal  Document  status:  Not  started  /  In  Progress  /  Done  /  Approved   
+Problem  Statement  
+Current  State  
+Marketing,  CRM,  and  analytics  teams  spend  signiﬁcant  time  manually  creating  experiment  
+briefs
+ 
+before
+ 
+launching
+ 
+tests
+ 
+and
+ 
+generating
+ 
+readouts
+ 
+after
+ 
+tests
+ 
+complete.
+ 
+These
+ 
+tasks
+ 
+include:
+ 
+●  Summarizing  experiment  design  ●  Interpreting  control  vs  treatment  lift  ●  Identifying  responsive  segments  ●  Translating  metrics  into  leadership-friendly  insights  ●  Recommending  next  best  campaign  actions  
+Pain  Points  
+●  Highly  manual  →  2–6  hours  per  experiment  ●  Inconsistent  →  varies  by  analyst,  team,  category  ●  Prone  to  human  bias  or  misinterpretation  ●  Delays  experiment  activation  &  insight-to-action  cycles  ●  Cross-experiment  learnings  are  rarely  reused  ●  High  opportunity  cost  for  analysts  and  marketing  managers  
+Impact  
+●  ~8–12  analysts  regularly  impacted  ●  Campaign  delays  cause  potential  IGMV  loss  of  3–7%/month  depending  on  category  ●  ~200+  experiments  per  year  →  400–900  analyst  hours  spent  manually  documenting  ●  Delayed  insights  →  slow  campaign  iteration  cycles  ●  Lost  optimization  opportunities  →  inconsistent  scaling  of  winning  variants  
+
+Background  Context  
+●  Walmart  Category  Growth  teams  are  expanding  campaign  scale  across  seasonal,  BAU,  
+and
+ 
+category-win
+ 
+programs.
+ 
+There
+ 
+is
+ 
+a
+ 
+need
+ 
+for
+ 
+a
+ 
+scalable,
+ 
+automated
+ 
+system
+ 
+that
+ 
+reduces
+ 
+time-to-market
+ 
+and
+ 
+maximizes
+ 
+GMV
+ 
+returns.
+ 
+Target  Users  
+Primary  Users  
+Marketing  Managers  
+●  Need  fast,  clear  experiment  briefs  and  summaries  ●  Today  rely  on  analysts  to  produce  these  documents  
+CRM  /  Retention  Managers  
+●  Need  segment-level  insights  for  campaign  planning  
+Experiment  Analysts  
+●  Need  standardized  documentation  and  reduce  repetitive  reporting  
+Category  Growth  Leaders  
+●  Need  leadership-friendly  narratives,  not  raw  SQL  outputs  
+Secondary  Users  
+Data  Science  Teams  (for  validation)  
+●  Sales/Category  Partners  (for  strategic  guidance)  
+Product  Managers  
+●  Need  performance  insights  for  roadmap  decisions.  
+Category  Managers  /  Merchant  Teams  
+●  Use  experiment  insights  to  inform  ●  Assortment  planning  ●  Pricing  ●  Cross-category  bundling  ●  Interested  in  incremental  GMV  /  lift  insights  
+
+Marketing  Operations  (MarOps)  Team  
+●  Helps  push  audiences  into  ESPs  ●  Manages  campaign  triggers,  eligibility,  and  suppressions  ●  Ensures  campaign  ops  compliance  
+ 
+ 
+Need  Current  Workaround  Issues  
+A  way  to  generate  briefs  and  readouts  in  <1  minute  
+Manual  writing  in  Excel/PowerPoint  
+Slow,  inconsistent  
+Accurate,  standardized  insights  
+Copying  templates  from  previous  experiments  
+Error-prone  
+Interpretation  they  can  trust  without  manually  crunching  metrics  
+Manual  segmentation  and  uplift  interpretation  
+Not  scalable  
+Recommendations  for  future  campaigns  backed  by  data  
+Ofﬂine  notebooks  for  diagnostics  
+1–2  week  lag  
+Insights  Local  docs/intuition  Not  repeatable  
+ 
+
+Proposed  Solution  
+High-Level  Overview  
+Build  an  An  AI-powered  LLM  module  that  automatically  generates:  
+Experiment  Briefs  
+●  Hypothesis,  KPI  summary,  audience  rationale,  design  summary  
+Experiment  Readouts  
+●  Lift  interpretation  ●  Segment-level  insights  ●  Time  series  explanation  ●  Business  implications  
+Future  Campaign  Recommendations   
+●  Best  segments  to  target  next  ●  Creative/message  type  suggestions  ●  Suppression  lists  ●  Multi-cycle  roadmap  (next  3–6  campaigns)  ●  Insights  grounded  in  historical  experiment  learnings  
+ 
+How  It  Solves  the  Problems  
+Experiment  Data  →  JSON  →  LLM  →  Brief  /  Readout  /  Recommendations  →  UI  /  Export  
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+
+
+Key  Features  
+Must-Have  
+1.  Auto-Generated  Experiment  Briefs  
+Hypothesis,  KPI  summary,  design  summary,  audience  rationale  
+2.  Auto-Generated  Experiment  Readouts  
+Lift,  signiﬁcance,  segment  insights,  time-series  narrative  
+3.  Data-Grounded  Insights  
+LLM  constrained  to  provide  metrics  (no  hallucinations)  
+4.  Structured  JSON  Input  +  Prompt  Template  
+Ensures  consistent,  stable  output  format  
+5.  Validation  Layer  
+Ensures  all  numbers  match  input  metrics  
+6.  Editable  Output  Interface  
+User  can  reﬁne  before  exporting  
+Nice-to-Have  
+●  Advanced  Future  Campaign  Recommendations  ●  Multi-experiment  insights  ●  Segment  scaling/suppression  ●  Creative  recommendations  ●  Roadmap  for  next  3–6  cycles  ●  Export  as  PDF  or  email  ●  Multi-language  summaries  ●  Tone  selection  (executive  vs  analyst)  
+Intended  Beneﬁts  
+1.  Reduce  documentation  time  by  70–90%  2.  From  ~4  hours  per  test  →  <  5  minutes  3.  Standardize  insight  quality  across  teams  4.  Reduce  variance  in  reporting  
+
+5.  Accelerate  experimentation  velocity  by  20–40%  6.  Improve  adoption  of  experiment  learnings  7.  Future  recommendations  integrated  directly  8.  Increase  campaign  effectiveness  9.  Better  targeting,  messaging,  and  sequencing  recommendations  
+Constraints  and  Assumptions  
+Technical  Constraints  
+●  No  PII  can  be  passed  to  the  LLM  ●  Requires  upstream  data  availability:  ●  lift  metrics  ●  segment  performance  ●  uplift  predictions  ●  time-series  KPI  ●  Prompt  must  be  stable  and  schema-guided  
+Operational  Constraints  
+●  Business  users  expect  “leadership-ready”  tone  ●  Insights  must  adhere  strictly  to  metrics;  no  invented  claims  ●  Some  categories  may  have  sparse  experiment  history  (affects  recommendations)  
+Key  Assumptions  
+●  Experiment  data  is  timely  and  complete  ●  Feature  store  has  clean  uplift  and  segmentation  features  ●  Prior  experiment  library  is  accessible  ●  Analysts  will  validate  output  initially  
+ 
+Risk  Impact  Mitigation  
+LLM  hallucination  Incorrect  insights  Strict  prompting,  validation  layer  
+
+Missing  data  Partial  summary  Graceful  fallback  handling  
+Conﬂicting  signals  Bad  recommendations  Cross-experiment  weighting  
+Over-reliance  on  LLM  Reduced  analyst  oversight  
+Review  workﬂow  
+ 
+Out  of  Scope  
+●  Paid  ads  attribution  (Google/Facebook)  ●  Media  mix  modeling  ●  In-app  journey  orchestration  ●  Running  or  scheduling  experiments  ●  ESP  integration  or  push  automation  ●  Creative  generation  /  copywriting  for  campaigns  ●  Building  uplift  models  or  segmentation  engines  ●  Budget  optimization  algorithms  
+Document  Quality  
+●  Written  in  clear,  language  ●  Includes  visual  aids  where  helpful  ●  Length:  3-5  pages  (excluding  appendices)  
+ 
+
+Feature  Prioritization  
+
+Feature  Prioritization  
+#  Feature  Name  Feature  Category  
+Business  Value  
+Technical  Complexity  
+Score  
+Tier  
+1  LLM-generated  experiment  briefs  &  readouts  
+Functional  Medium  (2)  
+Low  (3)  6  MVP  
+2  Self-learning  optimization  engine  for  future  segments  
+Functional  High  (3)  High  (1)  3  Later  
+1.  LLM-Generated  Experiment  Briefs  &  Readouts  -  Highly  impactful  for  business  users,  
+reduces
+ 
+manual
+ 
+documentation
+ 
+work
+ 
+by
+ 
+70%+,
+ 
+improves
+ 
+standardization,
+ 
+and
+ 
+is
+ 
+low
+ 
+technical
+ 
+complexity
+ 
+-
+ 
+ideal
+ 
+for
+ 
+MVP.
+ 
+2.  Self-Learning  Optimization  Engine  for  Future  Segments  -   High  long-term  value  but  
+technically
+ 
+heavy
+ 
+(requires
+ 
+MAB,
+ 
+Bayesian
+ 
+optimization,
+ 
+or
+ 
+reinforcement
+ 
+learning).
+ 
+ 
+Better
+ 
+suited
+ 
+for
+ 
+V2
+ 
+after
+ 
+core
+ 
+experimentation
+ 
++
+ 
+measurement
+ 
+is
+ 
+stable.
+  
+Primary  Features  
+(Critical
+ 
+to
+ 
+the
+ 
+product’s
+ 
+core
+ 
+value)
+ 
+1.  LLM-Generated  Experiment  Briefs  &  Readouts  
+Automatically
+ 
+summarizes
+ 
+experiment
+ 
+setup,
+ 
+ﬁndings,
+ 
+and
+ 
+recommendations
+ 
+for
+ 
+analysts.
+ 
+ 
+Secondary  Features  
+(Enhances
+ 
+product
+ 
+value
+ 
+but
+ 
+not
+ 
+core
+ 
+to
+ 
+MVP)
+ 
+1.  Self-Learning  Optimization  Engine  
+Suggests
+ 
+next-best
+ 
+audiences
+ 
+and
+ 
+strategies
+ 
+based
+ 
+on
+ 
+insights
+ 
+from
+ 
+historical
+ 
+experiments.
+ 
+ 2.  Real-Time  Dashboards  
+Visual
+ 
+dashboards
+ 
+for
+ 
+experiment
+ 
+performance
+ 
+tracking
+ 
+and
+ 
+auditability.
+ 
+ 3.  External  ESP  API  Integrations  
+Pushes
+ 
+audience
+ 
+lists
+ 
+to
+ 
+ESP
+ 
+platforms
+ 
+like
+ 
+Salesforce,
+ 
+Adobe,
+ 
+Braze,
+ 
+etc.
+ 
+
+Supporting  Features  
+(Enable
+ 
+other
+ 
+capabilities
+ 
+but
+ 
+don’t
+ 
+provide
+ 
+direct
+ 
+user-facing
+ 
+value)
+ 
+1.  Data  &  Feature  Retrieval  Layer  
+Uniﬁed
+ 
+interface
+ 
+to
+ 
+fetch
+ 
+customer,
+ 
+transaction,
+ 
+events,
+ 
+and
+ 
+campaign
+ 
+data
+ 
+from
+ 
+GBQ.
+ 
+ 2.  Baseline  Data  Retrieval  Module  
+Pulls
+ 
+historical
+ 
+performance
+ 
+and
+ 
+control-group
+ 
+benchmarks.
+ 
+ 3.  Experiment  Database  Integration  
+Connects
+ 
+to
+ 
+existing
+ 
+randomization
+ 
+frameworks
+ 
+and
+ 
+experiment
+ 
+tracking
+ 
+systems.
+ 
+ 4.  Agent-to-Agent  Orchestration  Framework  
+Enables
+ 
+multi-agent
+ 
+workﬂow
+ 
+where
+ 
+each
+ 
+AI
+ 
+agent
+ 
+hands
+ 
+off
+ 
+output
+ 
+to
+ 
+the
+ 
+next.
+ 
+ 5.  Manual  Push  to  ESP  (MVP)  
+Enables
+ 
+CSV
+ 
+generation
+ 
+or
+ 
+direct
+ 
+upload
+ 
+until
+ 
+automated
+ 
+integrations
+ 
+are
+ 
+ready.
+ 
+ 
+MVP  Features  Deﬁnition  
+Feature  1:  LLM-Generated  Experiment  Briefs  &  Readouts  
+One-sentence  description:  
+Automatically  generates  human-readable  experiment  briefs,  campaign  summaries,  and  
+insights
+ 
+using
+ 
+LLMs.
+ 
+User  Story:  
+As  a  marketing  stakeholder ,  I  want  to  instantly  generate  a  clean,  executive-ready  summary  of  
+experiment
+ 
+performance
+,
+ 
+so
+ 
+that
+ 
+I
+ 
+can
+ 
+share
+ 
+insights
+ 
+without
+ 
+manual
+ 
+writing
+.
+ 
+Functional  Requirements:  
+●  Auto-generate  experiment  briefs  from  inputs  (segment,  KPI,  hypothesis)  ●  Generate  readouts  from  measurement  results  ●  Summarize  results  for  leadership  ●  Provide  recommendations  (LLM-based)  ●  Tone  selection  (executive,  analytic,  simpliﬁed)  
+
+User  Interface  Requirements:  
+Inputs:  
+●  Campaign  name  ●  Objective  ●  Target  segment  ●  KPIs  ●  Date  range  ●  Tone  selection  
+ 
+Constraints:  
+●  All  ﬁelds  must  be  completed  ●  Text:  200-character  limit  for  hypothesis  
+Outputs:  
+●  1-page  executive  summary  ●  1-page  detailed  readout  ●  Key  insights  +  Lift  drivers  ●  Recommended  next  steps  ●  Downloadable  doc  (PDF,  Word)  
+Format:  
+●  Text  summary  +  optional  charts  ●  Clipboard  copy  button  
+User  Experience  Notes:  
+●  Expected  response  time:  2–5  seconds  ●  Error  handling:  ○  If  KPI  data  unavailable  →  ask  user  to  select  fallback  ○  If  LLM  hallucination  detected  →  “Needs  review”  ﬂag  ●  Feedback  mechanism:  ○  “Reﬁne  summary”  button  ○  Users  can  regen  with  different  tone  
+
+System  Design  +  Data  and  output  
+
+ 
+High  Level  Architecture  
+  
+Low  Level  Architecture  
+ 
+
+
+ 
+Tech  Stack  
+1.  Platform  
+Code  Repository:  GitHub  
+Justiﬁcation:  
+GitHub
+ 
+is
+ 
+industry-standard,
+ 
+integrates
+ 
+with
+ 
+CI/CD,
+ 
+supports
+ 
+protected
+ 
+branches
+ 
+&
+ 
+issue
+ 
+tracking,
+ 
+and
+ 
+the
+ 
+team
+ 
+already
+ 
+has
+ 
+familiarity.
+ 
+Alternatives:
+ 
+GitLab
+ 
+(better
+ 
+DevOps
+ 
+pipeline
+ 
+integration),
+ 
+Bitbucket
+ 
+(tight
+ 
+Atlassian
+ 
+ecosystem
+ 
+integration).
+ 
+Development  Environment:  Local  +  GitHub  Codespaces  (optional)  
+Justiﬁcation:  
+Local
+ 
+development
+ 
+gives
+ 
+fastest
+ 
+feedback;
+ 
+Codespaces
+ 
+provides
+ 
+cloud-based
+ 
+fallback
+ 
+with
+ 
+preconﬁgured
+ 
+environments.
+ 
+Alternatives:
+ 
+GCP
+ 
+Cloud
+ 
+Shell
+ 
+Editor
+ 
+(lightweight
+ 
+but
+ 
+limited),
+ 
+VS
+ 
+Code
+ 
+Remote
+ 
+Containers.
+ 
+2.  Frontend  
+Framework:  HTML  +  CSS  +  Vanilla  JavaScript  
+Justiﬁcation:  
+Fits
+ 
+the
+ 
+MVP
+ 
+simplicity
+ 
+requirement,
+ 
+reduces
+ 
+build
+ 
+complexity,
+ 
+and
+ 
+makes
+ 
+integration
+ 
+with
+ 
+Flask
+ 
+endpoints
+ 
+straightforward.
+ 
+Alternatives:
+ 
+React
+ 
+(for
+ 
+scalable
+ 
+UI),
+ 
+Next.js
+ 
+(SSR
+ 
+&
+ 
+routing),
+ 
+Streamlit
+ 
+(for
+ 
+internal
+ 
+dashboards).
+ 
+UI  Libraries:  Bootstrap  +  Custom  CSS  
+Justiﬁcation:  
+Bootstrap
+ 
+accelerates
+ 
+UI
+ 
+creation,
+ 
+ensures
+ 
+responsiveness,
+ 
+and
+ 
+reduces
+ 
+manual
+ 
+CSS
+ 
+work.
+ 
+Alternatives:
+ 
+Tailwind
+ 
+(more
+ 
+ﬂexible
+ 
+but
+ 
+slower
+ 
+to
+ 
+adopt),
+ 
+Material
+ 
+UI
+ 
+(requires
+ 
+React).
+ 
+Authentication:  Flask-Login  or  JWT  Auth  
+Justiﬁcation:  
+Flask-Login
+ 
+works
+ 
+cleanly
+ 
+with
+ 
+Flask
+ 
+backend
+ 
+and
+ 
+supports
+ 
+role-based
+ 
+access.
+ 
+JWT
+ 
+supports
+ 
+stateless
+ 
+requests
+ 
+for
+ 
+API-ﬁrst
+ 
+design.
+ 
+
+ 
+Alternatives:  Firebase  Auth  (easier  but  unnecessary  for  on-prem  ﬂows),  Auth0  
+(enterprise-grade
+ 
+but
+ 
+costly).
+ 
+3.  Backend  
+Runtime:  Python  3.x  
+Justiﬁcation:  
+Python
+ 
+works
+ 
+best
+ 
+for
+ 
+AI/LLM
+ 
+integration,
+ 
+easy
+ 
+Excel
+ 
+and
+ 
+data
+ 
+wrangling,
+ 
+and
+ 
+strong
+ 
+Flask
+ 
+ecosystem.
+ 
+Alternatives:
+ 
+Node.js
+ 
+(faster
+ 
+concurrency),
+ 
+Go
+ 
+(high
+ 
+performance
+ 
+but
+ 
+slower
+ 
+development).
+ 
+Framework:  Flask  
+Justiﬁcation:  
+Lightweight,
+ 
+easy
+ 
+routing,
+ 
+minimal
+ 
+boilerplate
+ 
+—
+ 
+ideal
+ 
+for
+ 
+MVP
+ 
+backend
+ 
+services.
+ 
+Alternatives:
+ 
+FastAPI
+ 
+(faster
+ 
++
+ 
+built-in
+ 
+validation),
+ 
+Django
+ 
+(heavier
+ 
+with
+ 
+ORM).
+ 
+API  Layer:  Flask  RESTful  Endpoints  
+Justiﬁcation:  
+Clear
+ 
+separation
+ 
+of
+ 
+services,
+ 
+simple
+ 
+to
+ 
+expose
+ 
+LLM
+ 
+interactions
+ 
+and
+ 
+optimization
+ 
+pipelines.
+ 
+Alternatives:
+ 
+API
+ 
+Gateway
+ 
+(if
+ 
+moving
+ 
+to
+ 
+microservices
+ 
+later).
+ 
+Middleware:  Custom  Router  +  Error  Handling  Layer  
+Justiﬁcation:  
+Required
+ 
+to
+ 
+route
+ 
+user
+ 
+prompts
+ 
+(greeting
+ 
+→
+ 
+conceptual
+ 
+→
+ 
+analytical)
+ 
+and
+ 
+handle
+ 
+SQL
+ 
+error/repair
+ 
+ﬂow.
+ 
+Alternatives:
+ 
+Flask
+ 
+Blueprints
+ 
+for
+ 
+modularity.
+ 
+4.  Databases  &  Storage  
+Primary  Database:  Excel  File  Storage  (MVP)  
+Justiﬁcation:  
+Matches
+ 
+your
+ 
+requirement;
+ 
+simplest
+ 
+way
+ 
+to
+ 
+store
+ 
+structured
+ 
+data
+ 
+in
+ 
+early
+ 
+stages.
+ 
+Constraints:
+ 
+Not
+ 
+scalable
+ 
+long-term,
+ 
+no
+ 
+concurrency
+ 
+support.
+ 
+Alternatives
+ 
+for
+ 
+V2:
+ 
+SQLite
+ 
+(lightweight),
+ 
+PostgreSQL
+ 
+(scalable),
+ 
+BigQuery
+ 
+(best
+ 
+for
+ 
+analytical
+ 
+workloads).
+ 
+
+ 
+Object  Storage  (Optional  for  V2):  GCP  Cloud  Storage  
+Justiﬁcation:  
+Ideal
+ 
+for
+ 
+storing
+ 
+logs,
+ 
+large
+ 
+generated
+ 
+outputs,
+ 
+or
+ 
+training
+ 
+data.
+ 
+Alternatives:
+ 
+AWS
+ 
+S3,
+ 
+Azure
+ 
+Blob
+ 
+Storage.
+ 
+5.  AI  /  ML  Stack  
+LLM  Provider:  Google  Gemini  Pro  
+Justiﬁcation:  
+Already
+ 
+used
+ 
+in
+ 
+your
+ 
+architecture
+ 
+diagram;
+ 
+best
+ 
+for
+ 
+structured
+ 
+reasoning
+ 
+and
+ 
+SQL
+ 
+generation.
+ 
+Alternatives:
+ 
+OpenAI
+ 
+GPT-4.1
+ 
+(more
+ 
+reliable
+ 
+for
+ 
+code),
+ 
+Anthropic
+ 
+Claude
+ 
+3
+ 
+(strong
+ 
+safety
+ 
++
+ 
+reasoning).
+ 
+Model  Hosting:  API-based  (no  self-hosting  for  MVP)  
+Justiﬁcation:  
+Fastest
+ 
+integration;
+ 
+no
+ 
+GPU
+ 
+ops
+ 
+overhead.
+ 
+Alternatives:
+ 
+Vertex
+ 
+AI
+ 
+—
+ 
+if
+ 
+ﬁne-tuning
+ 
+or
+ 
+on-prem
+ 
+data
+ 
+security
+ 
+becomes
+ 
+important.
+ 
+6.  DevOps  &  Deployment  
+CI/CD:  GitHub  Actions  
+Justiﬁcation:  
+Tight
+ 
+integration
+ 
+with
+ 
+GitHub
+ 
+repo,
+ 
+easy
+ 
+workﬂows
+ 
+for
+ 
+linting,
+ 
+testing,
+ 
+and
+ 
+deployment
+ 
+to
+ 
+GCP.
+ 
+Alternatives:
+ 
+GitLab
+ 
+CI
+ 
+(powerful),
+ 
+Jenkins
+ 
+(customizable
+ 
+but
+ 
+heavy).
+ 
+Containerization:  Docker  
+Justiﬁcation:  
+Ensures
+ 
+consistent
+ 
+environment
+ 
+across
+ 
+dev,
+ 
+staging,
+ 
+and
+ 
+production.
+ 
+Alternatives:
+ 
+Podman
+ 
+(similar
+ 
+but
+ 
+less
+ 
+widely
+ 
+adopted).
+ 
+Compute  Deployment:  GCP  Cloud  Run  
+Justiﬁcation:  
+Serverless
+ 
+containers,
+ 
+autoscaling,
+ 
+extremely
+ 
+cheap
+ 
+for
+ 
+MVP.
+ 
+
+ 
+Alternatives:  
+GKE
+ 
+(more
+ 
+scalable),
+ 
+AWS
+ 
+EC2
+ 
+(manual
+ 
+infra).
+ 
+Infrastructure  as  Code:  Terraform  (Optional  for  V2)  
+Justiﬁcation:  
+Allows
+ 
+reproducible
+ 
+infra
+ 
+setup
+ 
+as
+ 
+the
+ 
+system
+ 
+grows.
+ 
+Alternatives:
+ 
+GCP
+ 
+Deployment
+ 
+Manager
+ 
+(GCP-speciﬁc).
+ 
+ 
+API  Endpoint  
+1.  /api/query  
+●  User  sends  message  →  LLM  decides  if  conceptual  or  analytical  ●  If  conceptual  →  respond  immediately  ●  If  analytical  →  generate  SQL  →  run  on  Excel  →  return  answer  
+ 
+Input:  
+{  "query":  "Give  me  uplift  for  campaign  A"  }   
+Output:  
+{    "type":  "analytical",    "sql":  "SELECT  ...",    "data":  [...],    "insights":  "Campaign  A  uplift  is  12%",    "rationale":  "Computed  using  test  vs  control  lift"  }        
+
+ 
+High  Level  View  of  Platform  Workﬂow  
+ 
+ 
+ The  platform  follows  a  Retrieval-Augmented  Generation  (RAG)  framework  and  a  Tool-Calling  
+mechanism,
+ 
+ensuring
+ 
+the
+ 
+LLM
+ 
+reasons
+ 
+over
+ 
+accurate,
+ 
+speciﬁc
+ 
+data.
+ 
+1.  User  Interface  and  Query  (Input)  
+●
+ 
+Action :  The  user  submits  a  natural  language  query  
+ (e.g.,  "Why  did  Variant  B  fail  to  meet  the  AOV  target  for  Gaming  Laptops?").
+ 
+2.  AI  Agent  Core  (Processing  &  Reasoning)  The  query  enters  the  LLM  Agent  Core,  which  acts  as  the  intelligent  orchestration  layer.
+ 
+●
+ 
+Tool  Calling  (Structured  Data  Access):  The  LLM  translates  the  natural  language  query  
+into
+ 
+speciﬁc
+ 
+API
+ 
+calls
+ 
+or
+ 
+SQL
+ 
+queries
+ 
+to
+ 
+retrieve
+ 
+quantitative
+ 
+data
+ 
+from
+ 
+the
+ 
+structured
+ 
+database
+ 
+layer.
+ 
+○
+ 
+Example  Query:  
+ "Compare  AOV  and  M_Score  for  Test_Variant_ID  A_Red  vs.  B_Blue  in  Model  2,  
+linked
+ 
+by
+ 
+Campaign_ID
+ 
+FBA002."
+ 
+●
+ 
+RAG  Engine  (Unstructured  Data  Access):  The  LLM  uses  the  RAG  Engine  to  semantically  
+search
+ 
+the
+ 
+Vector
+ 
+Embeddings
+ 
+created
+ 
+from
+ 
+Model
+ 
+5.
+ 
+○
+ 
+Example  Query:   
+"Find  transcripts  related  to  'setup'  or  'confusing'  where  the  Campaign_ID  is  
+FBA002."
+ 
+
+
+ 
+●
+ 
+Decision  Logic/Synthesis:  The  LLM  integrates  the  numerical  results  (e.g.,  AOV  
+difference)
+ 
+with
+ 
+the
+ 
+qualitative
+ 
+context
+ 
+(e.g.,
+ 
+negative
+ 
+setup
+ 
+sentiment)
+ 
+to
+ 
+form
+ 
+a
+ 
+complete
+ 
+diagnostic
+ 
+narrative.
+ 
+3.  Data  Layer  (The  Models)  The  AI  Agent  Core  queries  the  ﬁve  models  to  gather  all  required  context:  
+Data  Layer  Model  Function  and  Connection  
+Model  1:  Campaign  Deﬁnition  
+Provides  the  strategic  context  (e.g.,  the  Success_Metric_Target and  the  Variable_Tested).  
+Model  2:  Conversion  Event  Log  
+Provides  the  primary  performance  event  (Revenue,  Cost,  Customer_ID).  
+Model  3:  Customer  Attribute  Snapshot  
+Provides  the  proﬁle  features  (RFM,  Income  Group,  AOV)  linked  by  Customer_ID.  
+Model  4:  Transactional  Detail  
+Provides  granular  product  data  (L0-L4  Hierarchy)  linked  by  Order_ID.  
+Model  5:  Unstructured  Data  Provides  the  qualitative  context  and  root  cause  (CC  transcripts,  creative  text,  MOMs).  
+ 4.  Synthesized  Insight  (Output)  ●  Result :  The  LLM  delivers  the  ﬁnal  synthesized  output  to  the  user—a  concise,  
+actionable
+ 
+insight
+ 
+and
+ 
+recommendation.
+ 
+ 
+
+ 
+ 
+Campaign  Data  Repository  Example  -   Metadata & Sample
+ The  tables  deﬁne  the  complete  schema  for  the  ﬁve  models  necessary  for  implementation.  
+Models
+ 
+1-4
+ 
+are
+ 
+Structured
+ 
+(Database
+ 
+Tables).
+ 
+Model
+ 
+5
+ 
+is
+ 
+an
+ 
+Unstructured
+ 
+Data
+ 
+Index
+ 
+(Vector
+ 
+Database/Data
+ 
+Lake)
+.
+ 
+ Actionable  Recommendations  and  Strategy  
+Capability  Recommendation  Example  
+Targeting  and  Budget  Optimization  
+"Due  to  the  strong  success  of  the  'Upper-Mid  Income  Group'  in  the  last  test,  increase  the  budget  allocation  for  Facebook  Lookalike  audiences  targeting  this  segment  by  20%."  
+Creative/Messaging  Generation  
+"The  analysis  shows  the  'Scarcity'  Creative  Theme  outperformed  'Social  Proof'  for  Product  Category  L3:  Winter  Coats.  All  future  copy  generations  for  this  category  must  use  a  Scarcity  theme."  
+Friction  Mitigation  (Post-Conversion)  
+"Launch  a  new  post-conversion  nurture  campaign  speciﬁcally  focused  on  providing  simpliﬁed  setup  tutorials,  directly  addressing  the  pain  point  identiﬁed  in  the  CC  Transcripts."  
+    
+
+ 
+Sample  AI  Output  based  on  Input  queries:  Insights  and  
+Recommendations
+ The  following  table  demonstrates  how  the  LLM  synthesizes  structured  and  unstructured  data  
+to
+ 
+answer
+ 
+complex
+ 
+user
+ 
+queries.
+ 
+User  Prompt  LLM  Insight  (Diagnosis  using  Models  1-5)  
+LLM  Recommendation  (Actionable  Output)  
+Analyze  the  Gaming  Laptop  A/B  test  (FBA002)  and  give  me  a  clear  winner.  
+Insights :   
+Variant  A_Red  (Beneﬁt-Driven)  is  the  clear  winner.  It  exceeded  the  AOV  target  (900$)  by  acquiring  customers  with  a  high  M_Score  (950$  avg).  However,  the  unstructured  data  shows  that  Variant  B_Blue  (Social  Proof)  conversions  (CUST903)  suffered  from  signiﬁcant  'setup  confusion'  (Sentiment  0.35),  indicating  a  critical  post-purchase  ﬂaw  in  that  segment.  
+Recommendation :  
+1.  Roll  out  Variant  A_Red  globally.   
+2.  Address  Friction:  Create  a  mandatory  post-sale  email  sequence  (Nurture  Campaign)  focused  solely  on  'Setup/Onboarding'  for  the  Gaming  Laptop  line  to  prevent  churn  identiﬁed  in  the  transcripts.  
+What  should  we  do  differently  for  the  Winter  Coats  campaign  based  on  the  physical  test  (G001)?  
+Insights :   
+The  G001  campaign  successfully  achieved  its  goal  of  reactivating  lapsed  customers  (R_Score  7).  However,  the  Discount_Amount  drove  low-value  purchases.  Model  4  shows  the  average  purchase  was  only  $150,  which  is  low  for  the  Winter  Coats  line.  
+Recommendation :   
+1.  Change  Offer  Type:  For  the  next  campaign,  replace  the  'Percentage  Discount'  with  a  'Dollar  Off'  offer,  as  this  correlates  with  higher  AOV  for  this  income  group.   
+2.  Targeting:  Focus  budget  on  the  'Lower-Mid  Income  Group'  in  the  'Suburban  Core'  location,  as  this  segment  proved  most  responsive  to  the  initial  physical  touchpoint.  
+
+ 
+ 
+
+ 
+Implemetation  steps  
+
+ 
+Phase  1:  Data  Foundation  &  Schema  (Weeks  1–2)  
+Initial  setup  of  Database  and  Environment.  
+1.  Infrastructure  &  Environment  
+●  Repository  Setup:  Initialize  the  GitHub  repo.  Since  we  are  dealing  with  sensitive  
+experiment
+ 
+data,
+ 
+set
+ 
+up
+ 
+branch
+ 
+protection
+ 
+rules
+ 
+immediately
+ 
+.
+ ●  Access  Keys:  Provision  the  GCP  Project.  We  need  API  keys  for  Google  Gemini  Pro  
+speciﬁcally,
+ 
+as
+ 
+it’s
+ 
+the
+ 
+reasoning
+ 
+engine
+ 
+for
+ 
+the
+ 
+project
+ 
+.
+ ●  Dev  Environment:  Set  up  local  Python/Flask  environments  for  the  three-person  team  .  
+2.  The  5-Model  Data  Layer  (Excel  MVP)  Build  the  master  Campaign_Data.xlsx.  Do  not  use  
+placeholders;
+ 
+we
+ 
+need
+ 
+actual
+ 
+columns
+ 
+to
+ 
+test
+ 
+the
+ 
+logic
+ 
+.
+ 
+●  Models  1  &  2  (The  "What"):  Create  tabs  for  Campaign_Deﬁnition (Objectives)  and  Conversion_Log (Revenue/Orders).  ●  Model  3  (The  "Who"):  Create  the  Customer_Snapshot tab.  Critical:  Include  Income_Group,  RFM_Score,  and  LTV.  The  AI  needs  these  speciﬁc  columns  to  
+recommend
+ 
+which
+ 
+segment
+ 
+to
+ 
+target
+ 
+next
+ 
+.
+ ●  Model  4  (The  "Product"):  Create  Transactional_Detail with  L0–L4  hierarchy  to  validate  
+product-speciﬁc
+ 
+lift
+ 
+.
+ ●  Model  5  (The  "Why"):  Create  the  Unstructured_Data tab.  This  serves  as  our  "corpus"  for  
+RAG.
+ 
+Include
+ 
+columns
+ 
+for
+ Customer_ID,  Text_Snippet (transcripts/feedback),  and  Sentiment_Score .  
+3.  Ingestion  &  Indexing  
+●  Write  a  Python  script  (ingest.py)  to  parse  the  Excel  ﬁle  into  JSON.  ●  Vector  Setup:  Implement  a  lightweight  local  vector  store  (like  FAISS  or  ChromaDB).  The  
+script
+ 
+must
+ 
+take
+ 
+the
+ 
+text
+ 
+from
+ 
+Model
+ 
+5,
+ 
+chunk
+ 
+it,
+ 
+and
+ 
+index
+ 
+it.
+ 
+This
+ 
+allows
+ 
+the
+ 
+system
+ 
+to
+ 
+answer
+ 
+qualitative
+ 
+questions
+ 
+like
+ 
+"Why
+ 
+are
+ 
+users
+ 
+complaining
+ 
+about
+ 
+setup?"
+ 
+.
+ 
+Phase  2:  Logic  &  "The  Brain"  (Weeks  3–4)  
+This  phase  builds  the  backend  logic.  We  aren't  just  summarizing  text;  we  are  building  a  router  
+that
+ 
+decides
+ 
+how
+ 
+to
+ 
+answer
+ 
+a
+ 
+strategic
+ 
+question.
+ 
+4.  Backend  Framework  
+●  Initialize  the  Flask  application.  Set  up  the  /api/query endpoint  and  the  Auth  
+Middleware
+ 
+(Flask-Login)
+ 
+.
+ 
+
+ 
+5.  The  Logic  Router  Build  a  Python  function  that  classiﬁes  user  intent.  The  AI  needs  to  know  
+which
+ 
+"Tools"
+ 
+to
+ 
+pick
+ 
+up
+ 
+:
+ 
+●  If  the  user  asks  "Performance":  The  router  queries  Models  1  &  2  (Lift  calculation).  ●  If  the  user  asks  "Strategy/Targeting":  The  router  must  pull  from  Model  3.  ●  If  the  user  asks  "Friction/Issues":  The  router  must  trigger  a  RAG  search  on  Model  5.  
+6.  Prompt  Engineering  (Strategic  Focus)  We  need  to  move  beyond  simple  summaries.  Create  
+speciﬁc
+ 
+system
+ 
+prompts
+ 
+for
+ 
+recommendations:
+ 
+●  The  "Next  Best  Segment"  Prompt:  Feed  the  LLM  the  attributes  of  the  top  20%  of  
+customers
+ 
+from
+ 
+Model
+ 
+3.
+ 
+Ask
+ 
+it
+ 
+to
+ 
+deﬁne
+ 
+the
+ 
+persona
+ 
+for
+ 
+the
+ 
+next
+ 
+ad
+ 
+set
+ 
+.
+ ●  The  "Creative  Optimization"  Prompt:  Correlate  Model  1  (Variable  Tested)  with  Model  2  
+(Results).
+ 
+Ask
+ 
+the
+ 
+LLM
+ 
+to
+ 
+explicitly
+ 
+state
+ 
+which
+ 
+creative
+ 
+theme
+ 
+(e.g.,
+ 
+"Scarcity"
+ 
+vs.
+ 
+"Social
+ 
+Proof")
+ 
+should
+ 
+be
+ 
+the
+ 
+standard
+ 
+for
+ 
+the
+ 
+category
+ 
+.
+ 
+Phase  3:  Interface  &  Visualization  (Weeks  5–6)  
+The  UI  needs  to  guide  the  user  toward  action,  not  just  show  them  a  wall  of  text.  
+7.  Dashboard  Construction  
+●  Build  the  HTML/Bootstrap  frontend  .  ●  Input  Forms:  Create  structured  inputs  for  the  Experiment  Briefs  (Campaign  Name,  
+Hypothesis,
+ 
+Segments).
+ ●  The  "Action"  Card:  Don't  bury  the  lead.  Create  a  dedicated  UI  component  called  
+"Recommended
+ 
+Next
+ 
+Steps"
+ 
+that
+ 
+displays
+ 
+the
+ 
+output
+ 
+from
+ 
+the
+ 
+strategic
+ 
+prompts
+ 
+deﬁned
+ 
+in
+ 
+Phase
+ 
+2
+ 
+.
+ 
+8.  Integration  
+●  Connect  the  frontend  to  the  Flask  backend.  ●  Ensure  the  "Edit"  functionality  works—analysts  must  be  able  to  tweak  the  AI's  
+recommendation
+ 
+before
+ 
+exporting
+ 
+the
+ 
+ﬁnal
+ 
+PDF
+ 
+.
+ 
+Phase  4:  Validation  &  Deployment  (Week  7)  
+We  need  to  prove  the  AI  gives  good  advice,  not  just  grammatically  correct  advice.  
+9.  Deployment  
+●  Containerize  the  app  with  Docker  and  deploy  to  GCP  Cloud  Run  for  easy,  serverless  
+scaling
+ 
+.
+ 
+10.  Strategic  Backtesting  (The  "Turing  Test")  
+
+ 
+●  Run  a  "blind  test"  with  the  analysts.  Feed  the  system  data  from  an  old  experiment  
+where
+ 
+the
+ 
+team
+ 
+already
+ 
+knows
+ 
+the
+ 
+answer
+ 
+(e.g.,
+ 
+"We
+ 
+know
+ 
+the
+ 
+'Blue'
+ 
+creative
+ 
+worked
+ 
+best
+ 
+for
+ 
+'High
+ 
+Income'
+ 
+users").
+ ●  Success  Metric:  Does  the  AI  independently  recommend  targeting  "High  Income"  users  
+with
+ 
+"Blue"
+ 
+creative?
+ 
+If
+ 
+yes,
+ 
+the
+ 
+recommendation
+ 
+engine
+ 
+is
+ 
+valid.
+ 
+If
+ 
+no,
+ 
+reﬁne
+ 
+the
+ 
+logic
+ 
+in
+ 
+Step
+ 
+5
+ 
+.
+ 
+ 
+ 
+

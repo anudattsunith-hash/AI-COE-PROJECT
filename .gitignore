@@ -1,0 +1,23 @@
+
+# Python
+.env
+data/
+__pycache__/
+.venv/
+*.pyc
+
+# Node.js / Frontend
+frontend/node_modules/
+frontend2/node_modules/
+frontend/dist/
+frontend2/dist/
+frontend/.vite/
+frontend2/.vite/
+
+# Build artifacts
+*.log
+*.sqlite
+*.db
+
+# Streamlit
+.streamlit/

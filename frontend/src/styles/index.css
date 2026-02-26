@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --color-navy: #0b1221;
+  --accent-blue: #0071ce;
+  --accent-purple: #9b5cff;
+}
+
+.bg-navy{background-color:var(--color-navy)}
+
+/* DaisyUI will apply component styles */
